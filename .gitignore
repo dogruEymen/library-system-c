@@ -1,0 +1,16 @@
+# Compiled sources
+*.o
+*.a
+*.so
+*.out
+*.exe
+
+# Binaries
+/bin/
+
+# OS files
+.DS_Store
+
+# Editors/IDE
+.vscode/
+.idea/
